@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  api:
+    build: .
+    container_name: oncology-ai-assistant
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./Клинические_рекомендации_РФ:/app/Клинические_рекомендации_РФ
+      - ./data:/app/data

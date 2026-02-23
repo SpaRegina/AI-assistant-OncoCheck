@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ИИ-помощник в онкологии</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="ambient-glow"></div>
+    <main class="page">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <div>
+            <p class="brand-name">ИИ-помощник в онкологии</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero" id="role-screen">
+        <h1>Интеллектуальная поддержка в онкотерапии</h1>
+        <p class="subhead">
+          Анализ планов лечения на основе клинических рекомендаций Министерства Здравоохранения РФ
+        </p>
+
+        <div class="role-segment" role="group" aria-label="Выбор роли">
+          <button class="role-option" data-role="doctor" type="button">
+            <span>
+              <strong>Я врач</strong>
+              <small>Аудит плана лечения: соответствие стандартам, риски, ссылки на источники</small>
+            </span>
+          </button>
+          <button class="role-option" data-role="patient" type="button">
+            <span>
+              <strong>Я пациент</strong>
+              <small>Объяснение простым языком: соответствует ли лечение современным стандартам</small>
+            </span>
+          </button>
+        </div>
+
+        <div class="doctor-gate hidden" id="doctor-gate">
+          <p class="doctor-gate-title">Подтверждение квалификации врача (временная заглушка)</p>
+          <div class="doctor-gate-row">
+            <input
+              id="doctor-license-input"
+              type="text"
+              placeholder="Введите номер удостоверения"
+              autocomplete="off"
+            />
+            <button class="doctor-gate-confirm" id="doctor-license-confirm" type="button">Подтвердить</button>
+            <button class="doctor-gate-cancel" id="doctor-license-cancel" type="button">Отмена</button>
+          </div>
+          <p class="doctor-gate-error hidden" id="doctor-license-error">
+            Укажите номер удостоверения для доступа к расширенным функциям врача.
+          </p>
+        </div>
+
+        <p class="disclaimer">ИИ не заменяет врача. Решение всегда остается за специалистом.</p>
+      </section>
+
+      <section class="dialog hidden" id="analysis-screen" aria-live="polite">
+        <header class="dialog-header">
+          <span class="role-badge" id="role-badge">Врач</span>
+          <button class="ghost" id="change-role" type="button">Сменить роль</button>
+        </header>
+
+        <div class="wizard-head">
+          <h2 id="wizard-title">Аудит плана лечения</h2>
+        </div>
+
+        <form id="analysis-form" class="wizard-form">
+          <input id="request-type" name="request_type" type="hidden" value="treatment_review" />
+
+          <section class="step-card">
+            <p class="step-title">Шаг 1: Выберите режим проверки</p>
+            <div class="request-grid">
+              <button class="request-tile" data-request-type="next_steps" type="button">
+                <strong>План дальнейшей тактики</strong>
+                <small>Рекомендации по дальнейшей тактике на текущем этапе</small>
+              </button>
+              <button class="request-tile active" data-request-type="treatment_review" type="button">
+                <strong>Аудит плана лечения</strong>
+                <small>Проверка соответствия назначения клиническим стандартам</small>
+              </button>
+            </div>
+          </section>
+
+          <section class="step-card">
+            <p class="step-title">Шаг 2: Загрузите документы</p>
+
+            <div class="upload-block">
+              <div class="upload-meta">
+                <p class="upload-heading">Медицинская карта (анамнез)</p>
+              </div>
+              <label class="upload-dropzone" id="medical-dropzone" for="medical-history">
+                <input id="medical-history" name="medical_history" type="file" accept=".txt,.md,.pdf,.docx" required />
+                <span class="dropzone-icon" aria-hidden="true">&#9729;</span>
+                <span class="dropzone-title">Перетащите файл или нажмите для выбора</span>
+                <small>Поддерживаются форматы: .pdf, .txt, .docx, .md</small>
+              </label>
+              <div class="file-chip hidden" id="medical-file-chip">
+                <span id="medical-file-name"></span>
+                <button id="remove-medical-file" type="button">Удалить</button>
+              </div>
+            </div>
+
+            <div class="upload-block required-block" id="latest-block">
+              <div class="upload-meta">
+                <p class="upload-heading">Текущий протокол лечения</p>
+              </div>
+              <label class="upload-dropzone" id="latest-dropzone" for="latest-treatment">
+                <input id="latest-treatment" name="latest_treatment" type="file" accept=".txt,.md,.pdf,.docx" />
+                <span class="dropzone-icon" aria-hidden="true">&#9889;</span>
+                <span class="dropzone-title">Добавьте файл с последним назначением</span>
+                <small>Протокол, лист назначений, схема терапии</small>
+              </label>
+              <div class="file-chip hidden" id="latest-file-chip">
+                <span id="latest-file-name"></span>
+                <button id="remove-latest-file" type="button">Удалить</button>
+              </div>
+            </div>
+          </section>
+
+          <button class="primary launch-btn" id="analyze-btn" type="submit">
+            <span class="btn-label" id="analyze-btn-label">Запустить проверку</span>
+            <span class="spinner hidden" id="analyze-spinner" aria-hidden="true"></span>
+          </button>
+        </form>
+
+        <div class="chat-shell hidden" id="chat-shell">
+          <div class="bubble assistant hidden" id="assistant-message"></div>
+          <div class="result-card hidden" id="result-card">
+            <h3>Результат анализа</h3>
+            <p><strong>Тип запроса:</strong> <span id="request-type-result"></span></p>
+            <p><strong>Опора на клинические рекомендации:</strong> <span id="context-found"></span></p>
+            <p><strong>Структурная проверка плана:</strong> <span id="status"></span></p>
+            <div>
+              <strong>Источники рекомендаций:</strong>
+              <ul id="sources"></ul>
+            </div>
+            <div>
+              <strong>Ключевые замечания:</strong>
+              <ul id="issues"></ul>
+            </div>
+          </div>
+          <div class="bubble error hidden" id="error-message"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

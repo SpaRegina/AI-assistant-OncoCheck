@@ -1,0 +1,73 @@
+disease_name,icd_codes,file_name
+Нейроэндокринные опухоли 2025г,"C10-C97",kr-neo-_nejroendokrijnye_nps.pdf
+Рак губы 2024г,C00,kr-zno-guby-aor_final_dek.docx
+ЗНО полости рта 2024г,"C02-C06",zlokachestvennye_novoobrazovaniya_polosti_rta_final_15.11.doc
+Рак слюнных желез 2024г,"C06,C07,C08",1917-rak-slyun.zhelez_26.06.pdf
+Рак ротоглотки 2024г,"C01,C02,C05,C09,C10",1914-rak-rotoglotki_2706.pdf
+Рак носоглотки 2024г,C11,rak-nosoglotki_final.docx
+Рак гортаноглотки 2024г,"C12,C13",kr-gortanoglotka-itog_28.06.pdf
+Рак пищевода и кардии 2024г,"C15,C16",rak-pishhevoda-i-kardii_final.docx
+Рак желудка 2020г,C16,rak_zheludka.pdf
+ГИСО 2024г,"C15-C20,C48",giso_final_20.11.docx
+Рак ободочной кишки и ректосигмы 2025г,"C18,C19",kr_rak-obodochnoj-kishki-i-rektosigmoidnogo-perehoda_nps.docx
+Острая кишечная непроходимость при ЗНО 2017г,"C18-C20",ostraya_kishechnaya_neprokhodimost_opukholevoy_etiologii_u_vzroslykh.pdf
+Рак прямой кишки 2025г,C20,kr_rak-pryamoj-kishki_nps.docx
+Плоскоклеточный рак анального канала и кожи 2025г,"C21,C44",Плоскоклеточный рак анального канала и кожи.docx
+Рак печени (ГЦР) 2025г,C22,kr_rak-pecheni-gepatoczellyulyarnyj_nps.docx
+Рак ЖВП 2024г,"C22,C23,C24",biliarnyj-rak-kr_21.12.2024_mz_nps.docx
+Рак поджелудочной железы 2024г,C25,rak_podzheludochnoj_zhelezy_final_nps_mz.docx
+Рак полости носа и пазух 2020г,"C30,C31",rak_polosti_nosa.pdf
+Рак гортани 2024г,C32,rak-gortani_02.07.24_final.pdf
+Рак трахеи 2024г,C33,rak_trahei.pdf
+Рак легкого 2022г,C34,zlokachestvennoe-novoobrazovanie-bronhov-i-legkogo.pdf
+Опухоли средостения 2024г,"C37,C38",opuholi_sredosteniya.pdf
+Мезотелиома плевры, брюшины и других локализаций 2025г,"C38,C45",Мезотелиома плевры, брюшины.docx
+Герминогенные опухоли у мужчин 2024г,"C38,C48,C62",germinogennye-opuholi_-final.docx
+Саркомы костей 2025г,"C40,C41",kr_sarkomy-kostej_nps.docx
+Меланома кожи и слизистых 2025г,"C43,C51,C60.9,C63.2,C69.0,C00-C26,C30-C32,C52,C53,C77,C78,C79",kr_melanoma-kozhi-i-slizistyh-obolochek_nps.docx
+Базальноклеточный рак кожи 2024г,C44,5_kr_bazalnokletochnyj-rak-kozhi.pdf
+Плоскоклеточный рак кожи 2024г,C44,8_kr_ploskokletochnyj-rak-kozhi.pdf
+Карцинома Меркеля 2024г,C44,11_kr_karczinoma-merkelya.pdf
+Мезотелиома плевры и брюшины 2020г,C45,mezotelioma_plevry.pdf
+Саркома Капоши 2024г,C46,sarkoma-kaposhi_01.07_final.pdf
+Забрюшинные неорганные саркомы 2024г,C48,zabryushinnye-neorgannye-sarkomy_final.docx
+Саркома мягких тканей 2025г,C49,Саркома мягких тканей.docx
+Рак молочной железы 2021г,C50,rak-molochnoj-zhelezy-2021.pdf
+Рак вульвы 2024г,C51,kr-po-rv_-finish.docx
+Рак влагалища 2024г,C52,nps_rvlagalishha-_-finish-01.11.24.docx
+Рак шейки матки 2024г,C53,rshm_na-finish_18.11.docx
+Рак матки 2021г,C54,rak-tela-matki-i-sarkomy-matki-2021.pdf
+Неэпителиальные опухоли яичников 2024г,C56,noya_final.docx
+Рак яичников, маточной трубы, первичный рак брюшины 2024г,"C56,C57",rak-yaichnikov_01.07.pdf
+Пограничные опухоли яичников 2024г,C56,kr-po-poya_final_15.11.docx
+Трофобластические опухоли 2025г,C58,trofoblasticheskie-opuholi-kr_2025_nps_pravlenie.pdf
+Рак полового члена 2024г,C60,2_kr_rak-polovogo-chlena.pdf
+Рак предстательной железы 2021г,C61,rpzh.pdf
+Рак почки 2025г,C64,kr-rak-parenhimy-pochki_nps_pravlenie.pdf
+Уротелиальный рак верхних мочевых путей 2023г,"C65,C66",urotelialnyj_rak_verhnih_moch_putej_23.pdf
+Рак мочевого пузыря 2023г,C67,rak-mochevogo-puzyrya_23.pdf
+Рак уретры 2023г,C68,rak_uretry_23.pdf
+Увеальная меланома 2025г,C69,Увеальная меланома.docx
+Первичные опухоли ЦНС 2025г,"C70-C72",Первичные опухоли центральной нервной системы.docx
+Дифференцированный рак щитовидной железы 2024г,C73,differencirovannyj_rak_shchitovidnoj_zhelezy.pdf
+Медуллярный рак щитовидной железы 2024г,C73,medullyarnyj_rak_shchitovidnoj_zhelezy.pdf
+Рак коры надпочечника 2025г,C74,Рак коры надпочечника (Адренокортикальный рак).docx
+Опухоли невыявленной первичной локализации 2024г,"C76-C80",kr_onpl_final-21.11.doc
+МТС в ГМ 2024г,C79.3,mgm_dorabotka_proekta_kr_final-_rubrikator.docx
+Лимфома Ходжкина 2020г,C81,limfoma_hodzhkina.pdf
+Фолликулярная лимфома 2020г,C82,follikuljarnaja_limfoma.pdf
+Лимфома маргинальной зоны 2020г,C83.0,marginalnaja_zona.pdf
+Лимфома из клеток мантии 2020г,C83.1,limfoma_iz_kletok_mantii.pdf
+Нодальные Т-клеточные лимфомы 2020г,"C84,C86",nodalnye_t-kletochnye_limfomy.pdf
+Макроглобулинемия Вальденстрема 2020г,C88,makroglobulinemija_valdenstrema.pdf
+Агрессивные нефолликулярные лимфомы 2020г,"C83,C85,C91",agressivnye_nefollikuljarnye_limfomy.pdf
+Множественная миелома 2020г,C90.0,mnozhestvennaja_mieloma.pdf
+Солитарная экстрамедуллярная плазмоцитома 2020г,C90.2,solitarnaja_plazmocitoma.pdf
+Волосатоклеточный лейкоз 2020г,C91.4,volosatokletochnyj_lejkoz.pdf
+Хронический лимфоцитарный лейкоз/лимфома из малых лимфоцитов 2020г,C91.1,hronicheskij_limfocitarnyj_lejkoz.pdf
+Острые лимфобластные лейкозы 2020г,"C91,C83",oll.pdf
+Хронический миелолейкоз 2020г,C92.1,hronicheskij_mielolejkoz.pdf
+Лейкозы 2020г,"C92-C94",ostrye_mieloidnye_lejkozy.pdf
+Острый промиелоцитарный лейкоз 2020г,C92.4,ostryj_promielocitarnyj_lejkoz.pdf
+Анемия при ЗНО 2024г,D63,2153-anemiya-pri-zno_final.pdf
+Миелодиспластический синдром 2020г,D46,mielodisplasticheskij_sindrom.pdf
